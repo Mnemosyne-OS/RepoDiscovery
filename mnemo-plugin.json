@@ -1,0 +1,43 @@
+{
+  "name": "@mnemosyne-plugins/mnemo-repo-discovery",
+  "displayName": "Repo Discovery",
+  "version": "0.1.0",
+  "category": "Research",
+  "icon": "icon.svg",
+  "vendor": "Mnemosyne Labs",
+  "license": "MIT",
+  "description": "Repositories that are rising on GitHub, sorted by your own keywords and shown one card at a time: pass, keep, come back to your list. Each card shows GitHub's numbers and where its speed comes from (the trending page, the average since birth, or two counts the app saw itself). A repository that takes off can show up even when it matches none of your keywords. Reads GitHub without a token. A repository you keep is written, with your note, to the app's own sandbox vault. With the window closed, Mnemosyne OS watches your keyword lines and the releases of the repositories you follow.",
+  "descriptionI18n": {
+    "en": "Repositories that are rising on GitHub, sorted by your own keywords and shown one card at a time: pass, keep, come back to your list. Each card shows GitHub's numbers and where its speed comes from (the trending page, the average since birth, or two counts the app saw itself). A repository that takes off can show up even when it matches none of your keywords. Reads GitHub without a token. A repository you keep is written, with your note, to the app's own sandbox vault. With the window closed, Mnemosyne OS watches your keyword lines and the releases of the repositories you follow.",
+    "fr": "Les dépôts qui montent sur GitHub, triés par tes mots-clés et montrés une carte à la fois : passer, garder, retrouver ta liste. Chaque carte montre les chiffres de GitHub et la source de sa vitesse (la page trending, la moyenne depuis la naissance, ou deux comptes vus par l'app). Un dépôt qui décolle peut apparaître même s'il ne colle à aucun de tes mots-clés. Lit GitHub sans jeton. Un dépôt gardé est écrit, avec ta note, dans le coffre bac à sable de l'app. Fenêtre fermée, Mnemosyne OS surveille tes lignes de mots-clés et les releases des dépôts que tu suis.",
+    "es": "Los repositorios que suben en GitHub, ordenados por tus palabras clave y mostrados de una tarjeta en una: pasar, guardar, volver a tu lista. Cada tarjeta muestra las cifras de GitHub y de dónde viene su velocidad (la página trending, la media desde su creación, o dos recuentos vistos por la app). Un repositorio que despega puede aparecer aunque no coincida con ninguna de tus palabras clave. Lee GitHub sin token. Un repositorio guardado se escribe, con tu nota, en el almacén aislado de la app. Con la ventana cerrada, Mnemosyne OS vigila tus líneas de palabras clave y las versiones de los repositorios que sigues."
+  },
+  "keywords": [
+    "github",
+    "trending",
+    "repositories",
+    "repos",
+    "stars",
+    "discovery",
+    "developers"
+  ],
+  "permissions": [
+    "vault:read",
+    "vault:write",
+    "watch:background"
+  ],
+  "updateStrategy": "git",
+  "entrypoints": {
+    "renderer": "index.html"
+  },
+  "widgets": [
+    {
+      "id": "mnemo-repo-discovery-main",
+      "icon": "🔭",
+      "name": "Repo Discovery",
+      "route": "index.html",
+      "defaultWidth": 1100,
+      "defaultHeight": 800
+    }
+  ]
+}
